@@ -2,9 +2,9 @@
 
 A minimal command-line YouTube audio downloader — URL in, MP3 out.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![yt-dlp](https://img.shields.io/badge/yt--dlp-downloader-FF0033?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+![Python](https://img.shields.io/badge/Python-202020?style=flat-square&logo=python&logoColor=white)
+![yt-dlp](https://img.shields.io/badge/yt--dlp-downloader-202020?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-202020?style=flat-square)
 
 A tiny Python script that asks for a YouTube URL and saves its audio as a **192 kbps MP3** in the current working directory. No arguments, no config, no extra features — just the core.
 
